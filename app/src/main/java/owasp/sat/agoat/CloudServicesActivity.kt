@@ -11,7 +11,7 @@ import androidx.core.view.WindowInsetsCompat
 
 class CloudServicesActivity : AppCompatActivity() {
     private val aws_access_key_id = "AKIAX56QKKOLPQ7G7ABC"
-    private val aws_secret_access_key = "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"
+    private val aws_secret_access_key = System.getenv("AWS_SECRET_ACCESS_KEY") ?: ""
     val output = "json"
     val region = "ap-south-2"
     override fun onCreate(savedInstanceState: Bundle?) {
