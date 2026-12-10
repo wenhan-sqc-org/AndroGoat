@@ -65,7 +65,7 @@ class AccessControlIssue1Activity : AppCompatActivity() {
     }
 
     private fun hashPIN(pinValue: String): String {
-        val md = MessageDigest.getInstance("MD5").digest(pinValue.toByteArray()).joinToString("") { "%02x".format(it) }
+        val md = MessageDigest.getInstance("SHA-256").digest(pinValue.toByteArray()).joinToString("") { "%02x".format(it) }
         return md
     }
 }
